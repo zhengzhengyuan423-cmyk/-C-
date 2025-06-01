@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\\u84DD\u6865\u676F\\acwing\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{29F769AF-8D3A-440E-8CCC-073BD6E12E37}|acwing\\acwing.vcxproj|E:\\\u84DD\u6865\u676F\\acwing\\acwing\\\u6E90.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{29F769AF-8D3A-440E-8CCC-073BD6E12E37}|acwing\\acwing.vcxproj|solutionrelative:acwing\\\u6E90.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "\u6E90.cpp",
+              "DocumentMoniker": "E:\\\u84DD\u6865\u676F\\acwing\\acwing\\\u6E90.cpp",
+              "RelativeDocumentMoniker": "acwing\\\u6E90.cpp",
+              "ToolTip": "E:\\\u84DD\u6865\u676F\\acwing\\acwing\\\u6E90.cpp*",
+              "RelativeToolTip": "acwing\\\u6E90.cpp*",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAAAAEAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-03-08T08:22:11.655Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

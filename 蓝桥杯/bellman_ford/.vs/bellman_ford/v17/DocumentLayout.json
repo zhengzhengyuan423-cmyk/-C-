@@ -1,0 +1,53 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\\u84DD\u6865\u676F\\bellman_ford\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{93A59E45-1D9D-4D07-A874-77E9C0AD9B3A}|bellman_ford\\bellman_ford.vcxproj|E:\\\u84DD\u6865\u676F\\bellman_ford\\bellman_ford\\dijkstra.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{93A59E45-1D9D-4D07-A874-77E9C0AD9B3A}|bellman_ford\\bellman_ford.vcxproj|solutionrelative:bellman_ford\\dijkstra.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{93A59E45-1D9D-4D07-A874-77E9C0AD9B3A}|bellman_ford\\bellman_ford.vcxproj|E:\\\u84DD\u6865\u676F\\bellman_ford\\bellman_ford\\\u6E90.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{93A59E45-1D9D-4D07-A874-77E9C0AD9B3A}|bellman_ford\\bellman_ford.vcxproj|solutionrelative:bellman_ford\\\u6E90.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "dijkstra.cpp",
+              "DocumentMoniker": "E:\\\u84DD\u6865\u676F\\bellman_ford\\bellman_ford\\dijkstra.cpp",
+              "RelativeDocumentMoniker": "bellman_ford\\dijkstra.cpp",
+              "ToolTip": "E:\\\u84DD\u6865\u676F\\bellman_ford\\bellman_ford\\dijkstra.cpp",
+              "RelativeToolTip": "bellman_ford\\dijkstra.cpp",
+              "ViewState": "AgIAACoAAAAAAAAAAAAnwDcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-03-08T11:41:26.354Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "\u6E90.cpp",
+              "DocumentMoniker": "E:\\\u84DD\u6865\u676F\\bellman_ford\\bellman_ford\\\u6E90.cpp",
+              "RelativeDocumentMoniker": "bellman_ford\\\u6E90.cpp",
+              "ToolTip": "E:\\\u84DD\u6865\u676F\\bellman_ford\\bellman_ford\\\u6E90.cpp",
+              "RelativeToolTip": "bellman_ford\\\u6E90.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB8AAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-02-22T03:02:35.398Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,88 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\\u84DD\u6865\u676F\\3.15\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{BF0C38F0-5D01-406B-A995-FE94D01FC03E}|3.15\\3.15.vcxproj|E:\\\u84DD\u6865\u676F\\3.15\\3.15\\PERKET.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{BF0C38F0-5D01-406B-A995-FE94D01FC03E}|3.15\\3.15.vcxproj|solutionrelative:3.15\\PERKET.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BF0C38F0-5D01-406B-A995-FE94D01FC03E}|3.15\\3.15.vcxproj|E:\\\u84DD\u6865\u676F\\3.15\\3.15\\\u9009\u6570.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{BF0C38F0-5D01-406B-A995-FE94D01FC03E}|3.15\\3.15.vcxproj|solutionrelative:3.15\\\u9009\u6570.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BF0C38F0-5D01-406B-A995-FE94D01FC03E}|3.15\\3.15.vcxproj|E:\\\u84DD\u6865\u676F\\3.15\\3.15\\\u8003\u524D\u4E34\u65F6\u62B1\u4F5B\u811A.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{BF0C38F0-5D01-406B-A995-FE94D01FC03E}|3.15\\3.15.vcxproj|solutionrelative:3.15\\\u8003\u524D\u4E34\u65F6\u62B1\u4F5B\u811A.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BF0C38F0-5D01-406B-A995-FE94D01FC03E}|3.15\\3.15.vcxproj|E:\\\u84DD\u6865\u676F\\3.15\\3.15\\\u7EC4\u5408\u7684\u8F93\u51FA.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{BF0C38F0-5D01-406B-A995-FE94D01FC03E}|3.15\\3.15.vcxproj|solutionrelative:3.15\\\u7EC4\u5408\u7684\u8F93\u51FA.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "PERKET.cpp",
+              "DocumentMoniker": "E:\\\u84DD\u6865\u676F\\3.15\\3.15\\PERKET.cpp",
+              "RelativeDocumentMoniker": "3.15\\PERKET.cpp",
+              "ToolTip": "E:\\\u84DD\u6865\u676F\\3.15\\3.15\\PERKET.cpp",
+              "RelativeToolTip": "3.15\\PERKET.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-03-15T12:32:37.493Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "\u8003\u524D\u4E34\u65F6\u62B1\u4F5B\u811A.cpp",
+              "DocumentMoniker": "E:\\\u84DD\u6865\u676F\\3.15\\3.15\\\u8003\u524D\u4E34\u65F6\u62B1\u4F5B\u811A.cpp",
+              "RelativeDocumentMoniker": "3.15\\\u8003\u524D\u4E34\u65F6\u62B1\u4F5B\u811A.cpp",
+              "ToolTip": "E:\\\u84DD\u6865\u676F\\3.15\\3.15\\\u8003\u524D\u4E34\u65F6\u62B1\u4F5B\u811A.cpp",
+              "RelativeToolTip": "3.15\\\u8003\u524D\u4E34\u65F6\u62B1\u4F5B\u811A.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACwAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-03-15T10:40:24.471Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "\u9009\u6570.cpp",
+              "DocumentMoniker": "E:\\\u84DD\u6865\u676F\\3.15\\3.15\\\u9009\u6570.cpp",
+              "RelativeDocumentMoniker": "3.15\\\u9009\u6570.cpp",
+              "ToolTip": "E:\\\u84DD\u6865\u676F\\3.15\\3.15\\\u9009\u6570.cpp",
+              "RelativeToolTip": "3.15\\\u9009\u6570.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-03-15T09:56:56.761Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "\u7EC4\u5408\u7684\u8F93\u51FA.cpp",
+              "DocumentMoniker": "E:\\\u84DD\u6865\u676F\\3.15\\3.15\\\u7EC4\u5408\u7684\u8F93\u51FA.cpp",
+              "RelativeDocumentMoniker": "3.15\\\u7EC4\u5408\u7684\u8F93\u51FA.cpp",
+              "ToolTip": "E:\\\u84DD\u6865\u676F\\3.15\\3.15\\\u7EC4\u5408\u7684\u8F93\u51FA.cpp",
+              "RelativeToolTip": "3.15\\\u7EC4\u5408\u7684\u8F93\u51FA.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-03-15T06:01:40.557Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

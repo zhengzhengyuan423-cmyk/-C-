@@ -1,0 +1,70 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\\u84DD\u6865\u676F\\BFS\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{F773B591-04EB-4C24-8CFE-EF0222AE173B}|BFS\\BFS.vcxproj|E:\\\u84DD\u6865\u676F\\BFS\\BFS\\\u62D3\u6251\u6392\u5E8F.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{F773B591-04EB-4C24-8CFE-EF0222AE173B}|BFS\\BFS.vcxproj|solutionrelative:BFS\\\u62D3\u6251\u6392\u5E8F.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F773B591-04EB-4C24-8CFE-EF0222AE173B}|BFS\\BFS.vcxproj|E:\\\u84DD\u6865\u676F\\BFS\\BFS\\\u8D70\u8FF7\u5BAB.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{F773B591-04EB-4C24-8CFE-EF0222AE173B}|BFS\\BFS.vcxproj|solutionrelative:BFS\\\u8D70\u8FF7\u5BAB.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F773B591-04EB-4C24-8CFE-EF0222AE173B}|BFS\\BFS.vcxproj|E:\\\u84DD\u6865\u676F\\BFS\\BFS\\\u516B\u6570\u7801.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{F773B591-04EB-4C24-8CFE-EF0222AE173B}|BFS\\BFS.vcxproj|solutionrelative:BFS\\\u516B\u6570\u7801.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "\u62D3\u6251\u6392\u5E8F.cpp",
+              "DocumentMoniker": "E:\\\u84DD\u6865\u676F\\BFS\\BFS\\\u62D3\u6251\u6392\u5E8F.cpp",
+              "RelativeDocumentMoniker": "BFS\\\u62D3\u6251\u6392\u5E8F.cpp",
+              "ToolTip": "E:\\\u84DD\u6865\u676F\\BFS\\BFS\\\u62D3\u6251\u6392\u5E8F.cpp",
+              "RelativeToolTip": "BFS\\\u62D3\u6251\u6392\u5E8F.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACIAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-03-09T09:42:22.298Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "\u8D70\u8FF7\u5BAB.cpp",
+              "DocumentMoniker": "E:\\\u84DD\u6865\u676F\\BFS\\BFS\\\u8D70\u8FF7\u5BAB.cpp",
+              "RelativeDocumentMoniker": "BFS\\\u8D70\u8FF7\u5BAB.cpp",
+              "ToolTip": "E:\\\u84DD\u6865\u676F\\BFS\\BFS\\\u8D70\u8FF7\u5BAB.cpp",
+              "RelativeToolTip": "BFS\\\u8D70\u8FF7\u5BAB.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-03-09T09:41:32.924Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "\u516B\u6570\u7801.cpp",
+              "DocumentMoniker": "E:\\\u84DD\u6865\u676F\\BFS\\BFS\\\u516B\u6570\u7801.cpp",
+              "RelativeDocumentMoniker": "BFS\\\u516B\u6570\u7801.cpp",
+              "ToolTip": "E:\\\u84DD\u6865\u676F\\BFS\\BFS\\\u516B\u6570\u7801.cpp",
+              "RelativeToolTip": "BFS\\\u516B\u6570\u7801.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-03-09T09:41:57.715Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

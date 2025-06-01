@@ -1,0 +1,49 @@
+﻿  源.cpp
+C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.41.34120\include\xutility(1523,14): error C2064: 项不会计算为接受 2 个参数的函数
+  (编译源文件“源.cpp”)
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.41.34120\include\xutility(1523,14):
+      模板实例化上下文(最早的实例化上下文)为
+          E:\蓝桥杯\3.31\3.31\源.cpp(17,65):
+          查看对正在编译的 类 模板 实例化“std::priority_queue<std::pair<int,int>,std::vector<std::pair<int,int>,std::allocator<std::pair<int,int>>>,cmp>”的引用
+          C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.41.34120\include\queue(374,10):
+          在编译 类 模板 成员函数“void std::priority_queue<std::pair<int,int>,std::vector<std::pair<int,int>,std::allocator<std::pair<int,int>>>,cmp>::push(std::pair<int,int> &&)”时
+              E:\蓝桥杯\3.31\3.31\源.cpp(23,15):
+              请参阅 "main" 中对 "std::priority_queue<std::pair<int,int>,std::vector<std::pair<int,int>,std::allocator<std::pair<int,int>>>,cmp>::push" 的第一个引用
+          C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.41.34120\include\queue(376,14):
+          查看对正在编译的函数 模板 实例化“void std::push_heap<std::_Vector_iterator<std::_Vector_val<std::_Simple_types<_Ty>>>,_Fn>(_RanIt,_RanIt,_Pr)”的引用
+          with
+          [
+              _Ty=std::pair<int,int>,
+              _Fn=cmp,
+              _RanIt=std::_Vector_iterator<std::_Vector_val<std::_Simple_types<std::pair<int,int>>>>,
+              _Pr=cmp
+          ]
+          C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.41.34120\include\algorithm(6669,14):
+          查看对正在编译的函数 模板 实例化“void std::_Push_heap_by_index<std::pair<int,int>*,std::pair<int,int>,_Fn>(_RanIt,__int64,__int64,_Ty &&,_Pr)”的引用
+          with
+          [
+              _Fn=cmp,
+              _RanIt=std::pair<int,int> *,
+              _Ty=std::pair<int,int>,
+              _Pr=cmp
+          ]
+          C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.41.34120\include\algorithm(6650,26):
+          查看对正在编译的函数 模板 实例化“bool std::_Debug_lt_pred<_Pr&,std::pair<int,int>&,_Ty&>(cmp&,_Ty1,_Ty2) noexcept(<expr>)”的引用
+          with
+          [
+              _Pr=cmp,
+              _Ty=std::pair<int,int>,
+              _Ty1=std::pair<int,int> &,
+              _Ty2=std::pair<int,int> &
+          ]
+  
+C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.41.34120\include\xutility(1516,32): error C2064: 项不会计算为接受 2 个参数的函数
+  (编译源文件“源.cpp”)
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.41.34120\include\xutility(1516,32):
+      模板实例化上下文(最早的实例化上下文)为
+          C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.41.34120\include\xutility(1523,39):
+          查看指向正在编译的变量模板“const bool _Debug_lt_pred_order_check_noexcept<cmp &,std::pair<int,int> &,std::pair<int,int> &,1>”的引用
+  
+C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.41.34120\include\xutility(1516,5): error C2056: 非法表达式
+  (编译源文件“源.cpp”)
+  
