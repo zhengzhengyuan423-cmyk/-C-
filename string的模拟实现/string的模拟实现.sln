@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.11.35219.272
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "string的模拟实现", "string的模拟实现\string的模拟实现.vcxproj", "{84E5641C-3D9C-4234-85A3-4963B08937BE}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|x64 = Debug|x64
+		Debug|x86 = Debug|x86
+		Release|x64 = Release|x64
+		Release|x86 = Release|x86
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{84E5641C-3D9C-4234-85A3-4963B08937BE}.Debug|x64.ActiveCfg = Debug|x64
+		{84E5641C-3D9C-4234-85A3-4963B08937BE}.Debug|x64.Build.0 = Debug|x64
+		{84E5641C-3D9C-4234-85A3-4963B08937BE}.Debug|x86.ActiveCfg = Debug|Win32
+		{84E5641C-3D9C-4234-85A3-4963B08937BE}.Debug|x86.Build.0 = Debug|Win32
+		{84E5641C-3D9C-4234-85A3-4963B08937BE}.Release|x64.ActiveCfg = Release|x64
+		{84E5641C-3D9C-4234-85A3-4963B08937BE}.Release|x64.Build.0 = Release|x64
+		{84E5641C-3D9C-4234-85A3-4963B08937BE}.Release|x86.ActiveCfg = Release|Win32
+		{84E5641C-3D9C-4234-85A3-4963B08937BE}.Release|x86.Build.0 = Release|Win32
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {94825421-E95C-435D-9F3B-A8E8D8ABA1B1}
+	EndGlobalSection
+EndGlobal
