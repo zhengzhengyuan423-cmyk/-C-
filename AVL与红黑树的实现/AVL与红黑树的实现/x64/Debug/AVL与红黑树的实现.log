@@ -1,0 +1,9 @@
+﻿  Test.cpp
+E:\C++比特实现代码\AVL与红黑树的实现\AVL与红黑树的实现\Test.cpp(27,12): warning C4244: “参数”: 从“time_t”转换到“unsigned int”，可能丢失数据
+E:\C++比特实现代码\AVL与红黑树的实现\AVL与红黑树的实现\Test.cpp(30,22): warning C4267: “参数”: 从“size_t”转换到“_Ty”，可能丢失数据
+E:\C++比特实现代码\AVL与红黑树的实现\AVL与红黑树的实现\Test.cpp(30,22): warning C4267:         with
+E:\C++比特实现代码\AVL与红黑树的实现\AVL与红黑树的实现\Test.cpp(30,22): warning C4267:         [
+E:\C++比特实现代码\AVL与红黑树的实现\AVL与红黑树的实现\Test.cpp(30,22): warning C4267:             _Ty=int
+E:\C++比特实现代码\AVL与红黑树的实现\AVL与红黑树的实现\Test.cpp(30,22): warning C4267:         ]
+E:\C++比特实现代码\AVL与红黑树的实现\AVL与红黑树的实现\AVL.h(91,1): warning C4715: “AVL<int,int>::insert”: 不是所有的控件路径都返回值
+  AVL与红黑树的实现.vcxproj -> E:\C++比特实现代码\AVL与红黑树的实现\x64\Debug\AVL与红黑树的实现.exe
