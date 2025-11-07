@@ -1,0 +1,47 @@
+﻿  test.cpp
+E:\C++比特实现代码\unordered_map和unordered_set的模拟实现\unordered_map和unordered_set的模拟实现\HSTable.h(211,53): warning C4267: “参数”: 从“size_t”转换到“unsigned long”，可能丢失数据
+  (编译源文件“test.cpp”)
+      E:\C++比特实现代码\unordered_map和unordered_set的模拟实现\unordered_map和unordered_set的模拟实现\HSTable.h(211,53):
+      模板实例化上下文(最早的实例化上下文)为
+          E:\C++比特实现代码\unordered_map和unordered_set的模拟实现\unordered_map和unordered_set的模拟实现\test.cpp(53,34):
+          查看对正在编译的 类 模板 实例化“myunordered_map<std::string,std::string,myhash<std::string>,myequal_to<K>>”的引用
+          with
+          [
+              K=std::string
+          ]
+          E:\C++比特实现代码\unordered_map和unordered_set的模拟实现\unordered_map和unordered_set的模拟实现\myunordered_map.h(17,71):
+          查看对正在编译的 类 模板 实例化“Hashtable<K,std::pair<const K,V>,myunordered_map<K,V,myhash<std::string>,myequal_to<K>>::MapOfT,Hash,Pred>”的引用
+          with
+          [
+              K=std::string,
+              V=std::string,
+              Hash=myhash<std::string>,
+              Pred=myequal_to<std::string>
+          ]
+          E:\C++比特实现代码\unordered_map和unordered_set的模拟实现\unordered_map和unordered_set的模拟实现\HSTable.h(201,23):
+          在编译 类 模板 成员函数“std::pair<HSIterator<K,T,T &,T *,KeyOfT,Hash,Pred>,bool> Hashtable<K,T,KeyOfT,Hash,Pred>::Insert(const T &)”时
+          with
+          [
+              K=std::string,
+              T=std::pair<const std::string,std::string>,
+              KeyOfT=myunordered_map<std::string,std::string,myhash<std::string>,myequal_to<std::string>>::MapOfT,
+              Hash=myhash<std::string>,
+              Pred=myequal_to<std::string>
+          ]
+              E:\C++比特实现代码\unordered_map和unordered_set的模拟实现\unordered_map和unordered_set的模拟实现\myunordered_map.h(40,3):
+              请参阅 "myunordered_map<std::string,std::string,myhash<std::string>,myequal_to<K>>::insert" 中对 "Hashtable<K,std::pair<const K,V>,myunordered_map<K,V,myhash<std::string>,myequal_to<K>>::MapOfT,Hash,Pred>::Insert" 的第一个引用
+          with
+          [
+              K=std::string
+          ]
+              E:\C++比特实现代码\unordered_map和unordered_set的模拟实现\unordered_map和unordered_set的模拟实现\test.cpp(54,13):
+              请参阅 "test_map" 中对 "myunordered_map<std::string,std::string,myhash<std::string>,myequal_to<K>>::insert" 的第一个引用
+          with
+          [
+              K=std::string
+          ]
+  
+E:\C++比特实现代码\unordered_map和unordered_set的模拟实现\unordered_map和unordered_set的模拟实现\HSTable.h(118,1): warning C4715: “HSIterator<int,int const ,int const &,int const *,myunordered_set<int,myhash<int>,myequal_to<int> >::SetOfT,myhash<int>,myequal_to<int> >::operator++”: 不是所有的控件路径都返回值
+E:\C++比特实现代码\unordered_map和unordered_set的模拟实现\unordered_map和unordered_set的模拟实现\HSTable.h(118): warning C4715: “HSIterator<std::basic_string<char,std::char_traits<char>,std::allocator<char> >,std::pair<std::basic_string<char,std::char_traits<char>,std::allocator<char> > const ,std::basic_string<char,std::char_traits<char>,std::allocator<char> > >,std::pair<std::basic_string<char,std::char_traits<char>,std::allocator<char> > const ,std::basic_string<char,std::char_traits<char>,std::allocator<char> > > const &,std::pair<std::basic_string<char,std::char_traits<char>,std::allocator<char> > const ,std::basic_string<char,std::char_traits<char>,std::allocator<char> > > const *,myunordered_map<std::basic_string<char,std::char_traits<char>,std::allocator<char> >,std::basic_string<char,std::char_traits<char>,std::allocator<char> >,myhash<std::basic_string<char,std::char_traits<char>,std::allocator<char> > >,myequal_to<std::basic_string<char,std::char_traits<char>,std::allocator<char> > > >::MapOfT,myhash<std::basic_string<char,std::char_traits<char>,std::allocator<char> > >,myequal_to<std::basic_string<char,std::char_traits<char>,std::allocator<char> > > >::operator++”: 不是所有的控件路径都返回值
+E:\C++比特实现代码\unordered_map和unordered_set的模拟实现\unordered_map和unordered_set的模拟实现\HSTable.h(118): warning C4715: “HSIterator<std::basic_string<char,std::char_traits<char>,std::allocator<char> >,std::pair<std::basic_string<char,std::char_traits<char>,std::allocator<char> > const ,std::basic_string<char,std::char_traits<char>,std::allocator<char> > >,std::pair<std::basic_string<char,std::char_traits<char>,std::allocator<char> > const ,std::basic_string<char,std::char_traits<char>,std::allocator<char> > > &,std::pair<std::basic_string<char,std::char_traits<char>,std::allocator<char> > const ,std::basic_string<char,std::char_traits<char>,std::allocator<char> > > *,myunordered_map<std::basic_string<char,std::char_traits<char>,std::allocator<char> >,std::basic_string<char,std::char_traits<char>,std::allocator<char> >,myhash<std::basic_string<char,std::char_traits<char>,std::allocator<char> > >,myequal_to<std::basic_string<char,std::char_traits<char>,std::allocator<char> > > >::MapOfT,myhash<std::basic_string<char,std::char_traits<char>,std::allocator<char> > >,myequal_to<std::basic_string<char,std::char_traits<char>,std::allocator<char> > > >::operator++”: 不是所有的控件路径都返回值
+  unordered_map和unordered_set的模拟实现.vcxproj -> E:\C++比特实现代码\unordered_map和unordered_set的模拟实现\x64\Debug\unordered_map和unordered_set的模拟实现.exe
