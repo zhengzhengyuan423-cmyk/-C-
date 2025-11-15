@@ -94,7 +94,7 @@ namespace open_address
 
 			if (load_factor() > 0.7)
 			{
-				//À©Èİ
+				//æ‰©å®¹
 				HashTable<K, V> _newtable;
 				_newtable._tables.resize(__stl_next_prime(_tables.size() + 1));
 				for (size_t i = 0; i < _tables.size(); i++)
@@ -155,8 +155,8 @@ namespace open_address
 		}
 
 	private:
-		size_t _n = 0;   //¹şÏ£±íÖĞÏÖÓĞµÄÊı¾İ¸öÊı
-		std::vector<Date> _tables;  //¶¯Ì¬Êı×é´æ´¢¹şÏ£Öµ
+		size_t _n = 0;   //å“ˆå¸Œè¡¨ä¸­ç°æœ‰çš„æ•°æ®ä¸ªæ•°
+		std::vector<Date> _tables;  //åŠ¨æ€æ•°ç»„å­˜å‚¨å“ˆå¸Œå€¼
 	};
 }
 
@@ -228,7 +228,7 @@ namespace hash_bucket
 
 			if (load_factor() > 0.98)
 			{
-				//À©Èİ
+				//æ‰©å®¹
 				HashTable<K, V> _newtable;
 				_newtable._tables.resize(__stl_next_prime(_tables.size() + 1));
 				Hash hash;
@@ -238,9 +238,9 @@ namespace hash_bucket
 					while (cur)
 					{
 						Node* next = cur->_next;
-						size_t hashi = hash(cur->_kv.first) % _tables.size();
-						cur->_next = _tables[hashi];
-						_tables[hashi] = cur;
+						size_t hashi = hash(cur->_kv.first) % _newtable._tables.size();
+						cur->_next = _newtable._tables[hashi];
+						_newtable._tables[hashi] = cur;
 						cur = next;
 					}
 					_tables[i] = nullptr;
