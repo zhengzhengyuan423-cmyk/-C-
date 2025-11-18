@@ -1,0 +1,66 @@
+﻿  test.cpp
+C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.41.34120\include\xutility(1523,14): error C2662: “bool Comp::operator ()(const std::pair<std::string,int>,const std::pair<std::string,int>)”: 不能将“this”指针从“const Comp”转换为“Comp &”
+  (编译源文件“test.cpp”)
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.41.34120\include\xutility(1523,14):
+      转换丢失限定符
+      E:\C++比特实现代码\std-set与map\std-set与map\test.cpp(292,7):
+      参见“Comp::operator ()”的声明
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.41.34120\include\xutility(1523,14):
+      尝试匹配参数列表“(const _Kty, const _Keyty)”时
+          with
+          [
+              _Kty=std::string
+          ]
+          and
+          [
+              _Keyty=std::basic_string<char,std::char_traits<char>,std::allocator<char>>
+          ]
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.41.34120\include\xutility(1523,14):
+      模板实例化上下文(最早的实例化上下文)为
+          E:\C++比特实现代码\std-set与map\std-set与map\test.cpp(303,26):
+          查看对正在编译的 类 模板 实例化“std::map<std::string,int,Comp,std::allocator<std::pair<const std::string,int>>>”的引用
+          C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.41.34120\include\map(345,18):
+          在编译 类 模板 成员函数“int &std::map<std::string,int,Comp,std::allocator<std::pair<const std::string,int>>>::operator [](const std::basic_string<char,std::char_traits<char>,std::allocator<char>> &)”时
+              E:\C++比特实现代码\std-set与map\std-set与map\test.cpp(306,8):
+              请参阅 "Solution::topKFrequent" 中对 "std::map<std::string,int,Comp,std::allocator<std::pair<const std::string,int>>>::operator []" 的第一个引用
+          C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.41.34120\include\map(346,16):
+          查看对正在编译的函数 模板 实例化“std::pair<std::_Tree_node<std::pair<const std::string,int>,std::_Default_allocator_traits<_Alloc>::void_pointer> *,bool> std::map<std::string,int,Comp,_Alloc>::_Try_emplace<const std::basic_string<char,std::char_traits<char>,std::allocator<char>>&,>(_Keyty)”的引用
+          with
+          [
+              _Alloc=std::allocator<std::pair<const std::string,int>>,
+              _Keyty=const std::basic_string<char,std::char_traits<char>,std::allocator<char>> &
+          ]
+          C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.41.34120\include\map(197,36):
+          查看对正在编译的函数 模板 实例化“std::_Tree_find_result<std::_Tree_node<std::pair<const std::string,int>,std::_Default_allocator_traits<_Alloc>::void_pointer> *> std::_Tree<std::_Tmap_traits<_Kty,_Ty,_Pr,_Alloc,false>>::_Find_lower_bound<std::basic_string<char,std::char_traits<char>,std::allocator<char>>>(const _Keyty &) const”的引用
+          with
+          [
+              _Alloc=std::allocator<std::pair<const std::string,int>>,
+              _Kty=std::string,
+              _Ty=int,
+              _Pr=Comp,
+              _Keyty=std::basic_string<char,std::char_traits<char>,std::allocator<char>>
+          ]
+          C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.41.34120\include\xtree(1610,17):
+          查看对正在编译的函数 模板 实例化“bool std::_Debug_lt_pred<const Comp&,const _Kty&,const _Keyty&>(_Pr,_Ty1,_Ty2) noexcept(<expr>)”的引用
+          with
+          [
+              _Kty=std::string,
+              _Keyty=std::basic_string<char,std::char_traits<char>,std::allocator<char>>,
+              _Pr=const Comp &,
+              _Ty1=const std::string &,
+              _Ty2=const std::basic_string<char,std::char_traits<char>,std::allocator<char>> &
+          ]
+  
+C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.41.34120\include\xutility(1516,32): error C2662: “bool Comp::operator ()(const std::pair<std::string,int>,const std::pair<std::string,int>)”: 不能将“this”指针从“const Comp”转换为“Comp &”
+  (编译源文件“test.cpp”)
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.41.34120\include\xutility(1516,32):
+      转换丢失限定符
+      E:\C++比特实现代码\std-set与map\std-set与map\test.cpp(292,7):
+      参见“Comp::operator ()”的声明
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.41.34120\include\xutility(1516,32):
+      尝试匹配参数列表“(const std::basic_string<char,std::char_traits<char>,std::allocator<char>>, const std::basic_string<char,std::char_traits<char>,std::allocator<char>>)”时
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.41.34120\include\xutility(1516,32):
+      模板实例化上下文(最早的实例化上下文)为
+          C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.41.34120\include\xutility(1523,39):
+          查看指向正在编译的变量模板“const bool _Debug_lt_pred_order_check_noexcept<Comp const &,std::basic_string<char,std::char_traits<char>,std::allocator<char> > const &,std::basic_string<char,std::char_traits<char>,std::allocator<char> > const &,1>”的引用
+  
